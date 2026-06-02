@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nombre válido</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white shadow-lg rounded-xl p-6 w-full max-w-md space-y-4">
+
+    <h1 class="text-2xl font-bold text-center">👤 Validar nombre</h1>
+
+    
+    <input
+      id="nombre"
+      type="text"
+      class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+      placeholder="Escribe tu nombre"
+    />
+
+    
+    <button
+      id="btnValidar"
+      class="w-full bg-indigo-500 text-white py-2 rounded-lg hover:bg-indigo-600 transition"
+    >
+      Validar
+    </button>
+
+    
+    <p id="resultado" class="text-center text-lg font-semibold text-gray-700"></p>
+
+  </div>
+
+  <script type="module" src="./nombre-valido.js"></script>
+</body>
+</html>

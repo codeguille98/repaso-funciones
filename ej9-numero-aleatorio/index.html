@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Número Aleatorio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white shadow-lg rounded-xl p-6 w-full max-w-md space-y-6 text-center">
+
+    <h1 class="text-2xl font-bold">🎲 Número Aleatorio</h1>
+
+    
+    <div id="resultado" class="text-5xl font-bold text-gray-800">
+      ---
+    </div>
+
+    
+    <button
+      id="btnGenerar"
+      class="w-full bg-blue-500 text-white py-3 rounded-lg hover:bg-blue-600 transition text-lg"
+    >
+      Generar número
+    </button>
+
+  </div>
+
+  <script type="module" src="./num-aleatorio.js"></script>
+</body>
+</html>

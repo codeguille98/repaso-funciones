@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Binario ↔ Decimal</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white shadow-lg rounded-xl p-6 w-full max-w-md space-y-4">
+
+    <h1 class="text-2xl font-bold text-center">🔢 Binario ↔ Decimal</h1>
+
+    
+    <input
+      id="numero"
+      type="text"
+      class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+      placeholder="Introduce número (ej: 1010 o 10)"
+    />
+
+    
+    <select
+      id="base"
+      class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+    >
+      <option value="2">Binario → Decimal</option>
+      <option value="10">Decimal → Binario</option>
+    </select>
+
+    
+    <button
+      id="btnConvertir"
+      class="w-full bg-purple-500 text-white py-2 rounded-lg hover:bg-purple-600 transition"
+    >
+      Convertir
+    </button>
+
+    
+    <p id="resultado" class="text-center text-lg font-semibold text-gray-700"></p>
+
+  </div>
+
+  <script type="module" src="./binario-decimal.js"></script>
+</body>
+</html>

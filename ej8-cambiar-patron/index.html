@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eliminar Patrón</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white shadow-lg rounded-xl p-6 w-full max-w-md space-y-4">
+
+    <h1 class="text-2xl font-bold text-center">Eliminar patrón</h1>
+
+   
+    <textarea
+      id="texto"
+      class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+      rows="5"
+      placeholder="Escribe el texto con patrones (ej: xyz1, xyz2...)"
+    ></textarea>
+
+    
+    <input
+      id="patron"
+      type="text"
+      class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+      placeholder="Patrón a eliminar (ej: xyz)"
+    />
+
+    
+    <button
+      id="btnEliminar"
+      class="w-full bg-red-500 text-white py-2 rounded-lg hover:bg-red-600 transition"
+    >
+      Eliminar patrón
+    </button>
+
+    
+    <p id="resultado" class="text-center text-lg font-semibold text-gray-700 whitespace-pre-wrap"></p>
+
+  </div>
+
+  <script type="module" src="./eliminar-patron.js"></script>
+</body>
+</html>
